@@ -8,7 +8,7 @@ The paper audits decision-theoretic rough set (DTRS) three-way rules — accept,
 
 ## Quick start
 
-**Colab, about 3 minutes:** open `notebooks/reproduce_audit_colab.ipynb` in Google Colab, set `REPO` to this repository's URL and choose *Runtime → Run all*. It re-fits the Adult models on the confirmatory splits and checks the Adult rows of the audit table against the paper. Set `FULL = True` to check all 180 confirmatory runs (about 30–40 minutes).
+**Colab, about 3 minutes:** open `notebooks/reproduce_audit_colab.ipynb` in Google Colab, choose *Runtime → Run all*. It re-fits the Adult models on the confirmatory splits and checks the Adult rows of the audit table against the paper. Set `FULL = True` to check all 180 confirmatory runs (about 30–40 minutes).
 
 **Everything, about 30–60 minutes on a CPU:**
 
