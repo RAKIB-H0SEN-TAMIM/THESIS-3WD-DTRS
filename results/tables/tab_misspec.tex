@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{Robustness to reviewer misspecification (confirmatory): \% runs with $|$eventual gap$|\le 5$\,pp.}\label{tab:misspec}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+Rule & at $(0.9,0.05)$ & own-box worst & true $r=0.8$ & true $r=0.6$ & full-grid worst & group $>$2pp worse (\%, max) \\
+\midrule
+FR-parity (C) & 27 & -- & 7 & 7 & 7 & 44.4 \\
+Reviewer-aware, point (D) & 97 & 97 & 26 & 22 & 22 & 67.8 \\
+NH, point & 97 & 97 & 27 & 26 & 26 & 10.0 \\
+NH, $b\in[0,0.1]$ & 98 & 96 & 67 & 31 & 31 & 13.9 \\
+NH, $r\in[0.8,0.9]$ & 97 & 96 & 96 & 91 & 91 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip\parbox{\linewidth}{\footnotesize Own-box worst: minimum over the reviewer settings the rule was designed for (C models no reviewer). Columns 4--5: minimum over $b\in\{0,0.05,0.1\}$. Full-grid worst: minimum over $r\in\{0.6,0.8,0.9\}$, $b\in\{0,0.05,0.1\}$ (the grid fixed in the analysis plan).}
+\end{table}

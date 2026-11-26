@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\caption{Implied false-rejection cost ratio $(\lambda_{NP}/\lambda_B)_P/(\lambda_{NP}/\lambda_B)_R=\tilde\beta_R/\tilde\beta_P$ on the calibrated scale (confirmatory).}\label{tab:implied}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Rule & median ratio & \% runs $>1$ & \% runs $<1$ \\
+\midrule
+Group-optimal (B$'$) & 1.01 & 52 & 48 \\
+FR-parity (C) & 1.49 & 90 & 10 \\
+Reviewer-aware, point (D) & 1.89 & 100 & 0 \\
+NH, point & 2.02 & 99 & 1 \\
+NH, $b\in[0,0.1]$ & 1.91 & 100 & 0 \\
+NH, $r\in[0.8,0.9]$ & 2.02 & 100 & 0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip\parbox{\linewidth}{\footnotesize Thresholds are mapped to calibrated probabilities with a per-group isotonic map fitted on VALIDATION before inverting Yao's formulas.}
+\end{table}

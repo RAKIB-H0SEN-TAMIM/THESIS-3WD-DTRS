@@ -1,0 +1,11 @@
+{
+  "title": "Code for: Who Gets Rejected, Who Gets Reviewed? Group Disparities and Reviewer-Aware Thresholds in Decision-Theoretic Three-Way Classification",
+  "upload_type": "software",
+  "description": "Scripts that download the public Adult and ACS 2018 data, fit the models, run the threshold rules and regenerate every table and figure of the paper. See README.md.",
+  "creators": [
+    {"name": "Tamim, Rakib Hosen", "affiliation": "Rajshahi University of Engineering & Technology"},
+    {"name": "Islam, Md. Zahirul", "affiliation": "Rajshahi University of Engineering & Technology"}
+  ],
+  "license": "MIT",
+  "keywords": ["three-way decision", "decision-theoretic rough sets", "algorithmic fairness", "human review"]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Code for: Who Gets Rejected, Who Gets Reviewed? Group Disparities and Reviewer-Aware Thresholds in Decision-Theoretic Three-Way Classification"
+type: software
+license: MIT
+authors:
+  - family-names: Tamim
+    given-names: Rakib Hosen
+    email: rakib.hosen.tamim.2k2@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Rajshahi University of Engineering & Technology"
+  - family-names: Islam
+    given-names: Md. Zahirul
+    affiliation: "Department of Computer Science and Engineering, Rajshahi University of Engineering & Technology"
+keywords:
+  - three-way decision
+  - decision-theoretic rough sets
+  - algorithmic fairness
+  - human review

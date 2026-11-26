@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering\small
+\caption{Configurations: number of records after filtering, share of the protected group, base rates and number of qualified protected-group members (before the 60/20/20 split).}\label{tab:data}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllrrrr}
+\toprule
+Data & Attr. & Threshold & $n$ & protected (\%) & base rate P/R (\%) & qualified P \\
+\midrule
+Adult & sex & \$50K & 45,222 & 32.5 & 11.4 / 31.2 & 1,669 \\
+Adult, no proxy & sex & \$50K & 45,222 & 32.5 & 11.4 / 31.2 & 1,669 \\
+ACS CA & sex & \$35K & 195,665 & 47.2 & 49.2 / 60.7 & 45,427 \\
+ACS CA & sex & \$50K & 195,665 & 47.2 & 34.9 / 46.6 & 32,238 \\
+ACS CA & sex & \$75K & 195,665 & 47.2 & 21.1 / 31.9 & 19,483 \\
+ACS CA & sex & \$100K & 195,665 & 47.2 & 11.7 / 21.2 & 10,791 \\
+ACS CA & sex & \$125K & 195,665 & 47.2 & 7.4 / 15.2 & 6,815 \\
+ACS TX & sex & \$50K & 135,924 & 46.9 & 28.3 / 43.7 & 17,994 \\
+ACS NY & sex & \$50K & 103,021 & 49.4 & 35.7 / 47.1 & 18,147 \\
+ACS NY & sex & \$100K & 103,021 & 49.4 & 10.0 / 18.5 & 5,094 \\
+ACS FL & sex & \$50K & 98,925 & 48.6 & 26.0 / 39.9 & 12,483 \\
+ACS FL & sex & \$100K & 98,925 & 48.6 & 6.1 / 15.1 & 2,920 \\
+ACS CA & race & \$50K & 129,563 & 6.6 & 34.5 / 44.3 & 2,951 \\
+ACS TX & race & \$50K & 118,364 & 10.6 & 27.3 / 38.5 & 3,422 \\
+ACS NY & race & \$50K & 85,312 & 13.7 & 32.3 / 44.9 & 3,764 \\
+ACS FL & race & \$50K & 90,747 & 12.7 & 18.9 / 35.9 & 2,183 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip\parbox{\linewidth}{\footnotesize Protected group: women (sex) or Black applicants (race); reference: men or White applicants. Race configurations contain only Black and White applicants.}
+\end{table}

@@ -1,0 +1,7 @@
+src/data/
+src/cache_conf/
+src/cache_expl/
+src/*_rules_*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

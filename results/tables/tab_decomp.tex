@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering\small
+\caption{Proposition~1 decomposition of $\log(\mathrm{FR}_P/\mathrm{FR}_R)$ under the group-calibrated score (confirmatory, models pooled).}\label{tab:decomp}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllrrrrr}
+\toprule
+Data & Attr. & Threshold & mass & mean score & base rate & total & $|$identity err.$|$ (pp) \\
+\midrule
+Adult & sex & \$50K & $+0.49$ & $-0.76$ & $+1.01$ & $+0.73$ & 1.73 \\
+Adult, no proxy & sex & \$50K & $+0.52$ & $-0.36$ & $+1.01$ & $+1.18$ & 2.33 \\
+ACS CA & sex & \$35K & $+0.49$ & $-0.09$ & $+0.21$ & $+0.61$ & 0.16 \\
+ACS CA & sex & \$50K & $+0.31$ & $-0.25$ & $+0.29$ & $+0.34$ & 0.32 \\
+ACS CA & sex & \$75K & $+0.25$ & $-0.14$ & $+0.41$ & $+0.52$ & 0.33 \\
+ACS CA & sex & \$100K & $+0.16$ & $-0.32$ & $+0.60$ & $+0.44$ & 0.69 \\
+ACS CA & sex & \$125K & $+0.14$ & $-0.33$ & $+0.72$ & $+0.54$ & 1.01 \\
+ACS TX & sex & \$50K & $+0.39$ & $-0.32$ & $+0.44$ & $+0.51$ & 0.36 \\
+ACS NY & sex & \$50K & $+0.37$ & $-0.20$ & $+0.28$ & $+0.45$ & 0.48 \\
+ACS NY & sex & \$100K & $+0.16$ & $-0.28$ & $+0.62$ & $+0.50$ & 1.28 \\
+ACS FL & sex & \$50K & $+0.36$ & $-0.15$ & $+0.43$ & $+0.65$ & 0.82 \\
+ACS FL & sex & \$100K & $+0.19$ & $-0.44$ & $+0.91$ & $+0.66$ & 2.29 \\
+ACS CA & race & \$50K & $+0.19$ & $+0.08$ & $+0.25$ & $+0.52$ & 0.83 \\
+ACS TX & race & \$50K & $+0.27$ & $+0.00$ & $+0.34$ & $+0.62$ & 1.20 \\
+ACS NY & race & \$50K & $+0.34$ & $+0.05$ & $+0.33$ & $+0.72$ & 0.58 \\
+ACS FL & race & \$50K & $+0.42$ & $-0.31$ & $+0.64$ & $+0.75$ & 1.06 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip\parbox{\linewidth}{\footnotesize mass $=\log$ ratio of $P(p\le\beta)$; mean score $=\log$ ratio of $E[p\mid p\le\beta]$; base rate $=-\log(\pi_P/\pi_R)$.}
+\end{table}
