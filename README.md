@@ -45,6 +45,7 @@ No data are stored in this repository. Sex and race are used only to define grou
 | 4 | `make_figures.py` | Figures 1–2 |
 | 5 | `make_datatable.py` | Data-set size table |
 | 5b | `bootstrap_ci.py` | 95% cluster-bootstrap intervals (configurations resampled) for the headline rule comparison: `tab_ci.tex`, `numbers_ci.tex` |
+| 5c | `sens_loss.py`, `sens_analyse.py` | **Post-hoc** loss-matrix sensitivity (four further losses on the confirmatory splits; not part of the analysis plan): `tab_loss_audit.tex`, `tab_loss_rules.tex`, `numbers_loss.tex` |
 | 6 | `appendix_extra.py` | Exploratory appendix analyses (review-cost sweep, parity without no-harm, corner-only SE check) |
 | – | `audit_check.py` | Compares the reproduced audit with the paper |
 | – | `analyse.py` | Shared helpers: Yao thresholds, decision rule, metrics, threshold grid |
@@ -53,6 +54,8 @@ No data are stored in this repository. Sex and race are used only to define grou
 
 The rules were developed on *exploratory* splits (ACS seeds 0–4, Adult seeds 0–9). Before any new split was evaluated, an analysis plan fixed the configurations, models, rules, tolerances, outcomes and fresh split seeds. All main-text results come from these *confirmatory* splits (ACS seeds 5–9, Adult seeds 10–19). Model randomness is fixed (seed 0), so runs differ only in the data split.
 
+
+The text of the analysis plan is in [`docs/analysis_plan.md`](docs/analysis_plan.md). It was written before the confirmatory splits were evaluated but was **not publicly registered**; it was added to this repository afterwards, so the repository timestamp does not prove when it was written.
 ## Contents of `results/`
 
 * `conf_audit_*.csv`, `expl_audit_*.csv` — one row per run: group metrics of the shared and group-calibrated rules, calibration bias, decomposition terms.

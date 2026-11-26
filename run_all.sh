@@ -27,6 +27,10 @@ python conf_pipeline.py 0 1 expl
 python make_tables.py conf expl ../results/tables
 python make_figures.py conf ../results/figures
 python bootstrap_ci.py conf ../results/tables          # cluster-bootstrap CIs for the headline rule comparison
+# POST-HOC loss-matrix sensitivity on the confirmatory splits (not part of the analysis plan; ~10 min per loss)
+export CACHE_DIR=cache_conf
+for L in "4 2 0.5" "2 4 0.5" "2 2 0.5" "4 2 1.0" "4 2 0.25"; do python sens_loss.py $L; done
+python sens_analyse.py ../results/tables
 python make_datatable.py ../results/tables
 CACHE_DIR=cache_expl python appendix_extra.py ../results/tables
 python audit_check.py conf

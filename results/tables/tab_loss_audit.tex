@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{Post-hoc loss-matrix sensitivity: audit and implied loss (confirmatory splits, 180 runs per loss).}\label{tab:loss-audit}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Loss $(\lambda_{PN},\lambda_{NP},\lambda_B)$ & $\alpha$ & $\beta$ & gap $>0$ & mean gap (pp) & cfg.\ mean $>0$ & B widens & DF (\%) & $\tilde\rho$ opt & $\tilde\rho$ C \\
+\midrule
+(4, 2, 0.5) & 0.875 & 0.250 & 173/180 & $+5.8$ & 32/32 & 163/180 & 36.0 & 1.01 & 1.49 \\
+(2, 4, 0.5) & 0.750 & 0.125 & 170/180 & $+3.4$ & 32/32 & 162/180 & 41.2 & 1.00 & 1.41 \\
+(2, 2, 0.5) & 0.750 & 0.250 & 173/180 & $+5.8$ & 32/32 & 163/180 & 28.8 & 1.01 & 1.49 \\
+(4, 2, 1) & 0.750 & 0.500 & 174/180 & $+7.5$ & 32/32 & 165/180 & 13.0 & 0.99 & 1.40 \\
+(4, 2, 0.25) & 0.938 & 0.125 & 170/180 & $+3.4$ & 32/32 & 162/180 & 52.3 & 1.00 & 1.41 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip\parbox{\linewidth}{\footnotesize Not part of the analysis plan. Gap: FR gap of the shared rule (A), protected minus reference. cfg.\ mean $>0$: configuration--model cells (out of 32) with a positive mean gap. B widens: runs in which group calibration enlarges the gap. DF: deferral rate of the shared rule. $\tilde\rho$: median implied FR-cost ratio on the calibrated scale (Section~\ref{sec:implied}). First row: the loss used everywhere else in the paper.}
+\end{table}
