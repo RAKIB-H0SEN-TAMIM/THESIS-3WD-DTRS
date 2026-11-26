@@ -26,6 +26,7 @@ python conf_pipeline.py 0 1 expl
 # Tables, figures and the exploratory appendix analyses
 python make_tables.py conf expl ../results/tables
 python make_figures.py conf ../results/figures
+python bootstrap_ci.py conf ../results/tables          # cluster-bootstrap CIs for the headline rule comparison
 python make_datatable.py ../results/tables
 CACHE_DIR=cache_expl python appendix_extra.py ../results/tables
 python audit_check.py conf

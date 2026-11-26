@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{Headline rule comparison with 95\% cluster-bootstrap confidence intervals (confirmatory; true reviewer $r=0.9$, $b=0.05$).}\label{tab:ci}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & $\Delta$evFR$_P$ (pp) & $\Delta$evFR$_R$ (pp) & $|$eventual gap$|$ (pp) & extra cost (\%) \\
+\midrule
+FR-parity (C) & $-7.5$\,[$-12.2$, $-3.6$] & $+2.4$\,[$+1.2$, $+3.7$] & 6.3\,[5.5, 7.1] & $+1.1$\,[$+0.3$, $+2.1$] \\
+Reviewer-aware, point (D) & $-9.7$\,[$-14.3$, $-6.0$] & $+4.1$\,[$+2.7$, $+5.3$] & 2.7\,[2.4, 3.1] & $+2.0$\,[$+1.0$, $+3.1$] \\
+NH, point & $-13.5$\,[$-19.1$, $-8.8$] & $+0.3$\,[$+0.2$, $+0.4$] & 2.6\,[2.2, 3.0] & $+3.1$\,[$+1.7$, $+4.6$] \\
+NH, $b\in[0,0.1]$ & $-16.1$\,[$-21.7$, $-11.4$] & $-0.2$\,[$-0.7$, $+0.3$] & 1.3\,[1.0, 1.6] & $+15.0$\,[$+6.2$, $+25.8$] \\
+NH, $r\in[0.8,0.9]$ & $-17.4$\,[$-23.9$, $-11.9$] & $-1.8$\,[$-3.4$, $-0.2$] & 1.3\,[1.0, 1.7] & $+35.7$\,[$+13.3$, $+60.2$] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip\parbox{\linewidth}{\footnotesize Point estimates equal those of Table~\ref{tab:rules}. Intervals: percentile bootstrap with the configuration as the resampling unit (16 configurations, all runs of a drawn configuration kept), $B=10000$. Changes are paired with the cost-optimal rule on the same run.}
+\end{table}

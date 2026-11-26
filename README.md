@@ -44,6 +44,7 @@ No data are stored in this repository. Sex and race are used only to define grou
 | 3 | `make_tables.py` | All result tables and the in-text number macros (`numbers.tex`) |
 | 4 | `make_figures.py` | Figures 1–2 |
 | 5 | `make_datatable.py` | Data-set size table |
+| 5b | `bootstrap_ci.py` | 95% cluster-bootstrap intervals (configurations resampled) for the headline rule comparison: `tab_ci.tex`, `numbers_ci.tex` |
 | 6 | `appendix_extra.py` | Exploratory appendix analyses (review-cost sweep, parity without no-harm, corner-only SE check) |
 | – | `audit_check.py` | Compares the reproduced audit with the paper |
 | – | `analyse.py` | Shared helpers: Yao thresholds, decision rule, metrics, threshold grid |
