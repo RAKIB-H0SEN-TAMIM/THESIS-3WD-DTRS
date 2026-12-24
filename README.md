@@ -2,7 +2,7 @@
 
 Code for the paper
 
-> R. H. Tamim and M. Z. Islam. *Who Gets Rejected, Who Gets Reviewed? Group Disparities and Reviewer-Aware Thresholds in Decision-Theoretic Three-Way Classification.* Manuscript submitted to the *International Journal of Approximate Reasoning*.
+> R. H. Tamim. *Who Gets Rejected, Who Gets Reviewed? Group Disparities and Reviewer-Aware Thresholds in Decision-Theoretic Three-Way Classification.* Manuscript submitted to the *International Journal of Machine Learning and Cybernetics*.
 
 The paper audits decision-theoretic rough set (DTRS) three-way rules — accept, defer to a human reviewer, reject — for group disparities in false rejection, explains them in DTRS terms, and proposes reviewer-aware "no-harm" threshold rules. Every number in the paper is produced by the scripts in `src/` from public data; nothing is typed by hand.
 
